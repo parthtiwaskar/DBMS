@@ -1,0 +1,69 @@
+SQL*Plus: Release 11.2.0.4.0 Production on Tue Jan 13 12:22:33 2026
+
+Copyright (c) 1982, 2013, Oracle.  All rights reserved.
+
+Enter user-name: a2
+Enter password:
+ERROR:
+ORA-01017: invalid username/password; logon denied
+
+
+Enter user-name: a2
+Enter password:
+ERROR:
+ORA-01017: invalid username/password; logon denied
+
+
+Enter user-name: a2
+Enter password:
+
+Connected to:
+Oracle Database 11g Enterprise Edition Release 11.2.0.4.0 - 64bit Production
+With the Partitioning, OLAP, Data Mining and Real Application Testing options
+
+SQL> create table p_info
+  2  (id int, name varchar2(50), contact int, desg varchar2(10));
+
+Table created.
+
+SQL> select * from p_info;
+
+no rows selected
+
+SQL> select * from tab;
+
+TNAME                          TABTYPE  CLUSTERID
+------------------------------ ------- ----------
+P_INFO                         TABLE
+
+SQL> select * from p_info;
+
+no rows selected
+
+SQL> insert into p_info
+  2  values(1,'parth',9112374119,'boss');
+
+1 row created.
+
+SQL> select * from p_info
+  2  select * from P_info;
+select * from P_info
+*
+ERROR at line 2:
+ORA-00933: SQL command not properly ended
+
+
+SQL> select * from p_info
+  2
+SQL> select * from p_info;
+
+        ID NAME                                                  CONTACT
+---------- -------------------------------------------------- ----------
+DESG
+----------
+         1 parth                                              9112374119
+boss
+
+
+SQL> commit
+  2
